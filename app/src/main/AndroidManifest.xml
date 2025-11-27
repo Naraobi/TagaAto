@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.tagaato"
+xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-permission
+        android:name="android.permission.READ_MEDIA_IMAGES"
+        tools:ignore="SelectedPhotoAccess" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"
+        tools:ignore="ScopedStorage" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TagaAto">
+
+        <activity android:name=".SearchBar"/>
+        <activity android:name=".Filter"/>
+
+        <activity android:name=".FirebaseMessaging"
+            tools:ignore="Instantiatable" />
+        <activity android:name=".ReportFinal"/>
+        <activity android:name=".ReportReason"/>
+        <activity android:name=".Report"/>
+        <activity android:name=".ImagePreview"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+        <activity android:name=".AfterPayment"/>
+        <activity android:name=".TermsandConditions2"/>
+        <activity android:name=".Payment"/>
+        <activity android:name=".CoinShop"/>
+        <activity android:name=".CoinProfile"/>
+
+        <activity android:name=".Review"/>
+        <activity android:name=".Booking"/>
+        <activity android:name=".JobDetailed"/>
+        <activity android:name=".PostJob"/>
+        <activity android:name=".Main"/>
+
+        <activity android:name=".Uploadphotos2"/>
+        <activity android:name=".DriversLiscense"/>
+        <activity android:name=".IdentityCard"/>
+        <activity android:name=".Passport"/>
+
+        <activity android:name=".VerifyIdentity"/>
+        <activity android:name=".UploadPhotos"/>
+        <activity android:name=".Documents"/>
+        <activity android:name=".VerifyPhone"/>
+        <activity android:name=".TermsConditions" />
+        <activity android:name=".MySkills" />
+
+        <activity android:name=".Location" />
+        <activity android:name=".Splash2" />
+        <activity android:name=".NewPassword" />
+
+
+        <activity android:name=".ForgotPassword" />
+        <activity android:name=".LOGIN"/>
+
+        <activity android:name=".Resume2"/>
+        <activity android:name=".Resume1"/>
+
+        <activity android:name=".Rolepickup"/>
+        <activity android:name=".CreateAccount"
+            android:windowSoftInputMode="adjustResize|stateHidden"/>
+
+        <activity android:name=".Onboarding3"/>
+
+        <activity android:name=".Onboarding2"/>
+
+        <activity android:name=".Onboarding1"/>
+        <activity
+            android:name=".SplashActivity"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

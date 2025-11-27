@@ -1,0 +1,26 @@
+<resources>
+    <!-- Spinner text color black -->
+    <style name="BlackSpinnerText" parent="Widget.AppCompat.Spinner">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:popupBackground">@android:color/black</item>
+    </style>
+
+    <style name="CustomPopupMenu" parent="Widget.AppCompat.PopupMenu">
+        <!-- Set background for dropdown -->
+        <item name="android:popupBackground">@drawable/edit_choice</item>
+        <!-- Optional: make text appearance consistent -->
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="MyPopupMenu" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@drawable/edit</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="filterpopup" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@drawable/edit_text</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+</resources>

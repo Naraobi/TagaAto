@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/Ivory"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content"
+        android:dividerPadding="8dp">
+        <ImageView
+            android:id="@+id/imageViews"
+            android:layout_width="30dp"
+            android:layout_height="45dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginStart="0dp"
+            android:src="@drawable/back_arrow"
+            android:contentDescription="@string/back_yes"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Profile Section -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="15dp"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:paddingBottom="12dp">
+            <!-- PROFILE IMAGE -->
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/viewJob_profileImage"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/circle_grey"
+                app:civ_border_width="2dp"
+                app:civ_border_color="@color/gray"
+                android:layout_marginEnd="12dp"
+                android:layout_gravity="center_vertical"/>
+
+
+            <!-- Name + Button Section -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <!-- Name + Book Now Button Row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+
+                    <TextView
+                        android:id="@+id/viewJob_fullName"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="John Doe"
+                        android:textStyle="bold"
+                        android:textSize="22sp"
+                        android:textColor="@android:color/black"
+                        android:ellipsize="end"
+                        android:singleLine="true" />
+                </LinearLayout>
+                <!-- Job Name -->
+                <TextView
+                    android:id="@+id/viewJob_jobName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Job Name"
+                    android:textSize="18sp"
+                    android:textColor="@color/black" />
+
+                <!-- Time Posted -->
+                <TextView
+                    android:id="@+id/viewJob_timePosted"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="5h"
+                    android:textSize="14sp"
+                    android:textColor="@color/black" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/viewJob_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Full description of the job goes here."
+            android:textSize="18sp"
+            android:lineSpacingExtra="3dp"
+            android:textColor="@color/black"
+            android:paddingBottom="16dp" />
+        <TextView
+            android:id="@+id/viewJob_availability"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginTop="30dp"
+            android:text="Available: Weekends"
+            android:background="@color/MetallicGold"
+            android:textSize="15sp"
+            android:fontFamily="@font/poppins_medium"
+            android:textColor="@color/brown" />
+
+            <TextView
+                android:id="@+id/viewJob_jobType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Part-time"
+                android:layout_marginTop="10dp"
+                android:textSize="15sp"
+                android:textColor="@color/black"
+                android:paddingEnd="16dp" />
+
+        <!-- Images Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+
+            android:text="Photos"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:paddingBottom="8dp" />
+
+        <androidx.core.widget.NestedScrollView
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Your views here -->
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/viewJob_imagesRecycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never" />
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "163801647051",
+    "project_id": "tagaato",
+    "storage_bucket": "tagaato.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163801647051:android:a899816b71fef7a413d84e",
+        "android_client_info": {
+          "package_name": "TagaAto.local.hiringapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIR2JF-1IsS1nEZxGYbge7D6vo6j0_TaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163801647051:android:6ae93f7ce188a34513d84e",
+        "android_client_info": {
+          "package_name": "com.example.tagaato"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIR2JF-1IsS1nEZxGYbge7D6vo6j0_TaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

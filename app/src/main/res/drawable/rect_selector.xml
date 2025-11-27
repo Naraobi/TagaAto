@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- When button is pressed or hovered -->
+    <item android:state_pressed="true" android:drawable="@drawable/rect_yellow" />
+    <item android:state_focused="true" android:drawable="@drawable/rect_yellow" />
+
+    <!-- Default (normal state) -->
+    <item android:drawable="@drawable/rect_gray" />
+
+</selector>

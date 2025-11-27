@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/Ivory"
+    tools:context=".Resume1">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="40dp">
+    <ImageView
+        android:id="@+id/imageViews"
+        android:layout_width="30dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="30dp"
+        android:src="@drawable/back_arrow"
+        android:contentDescription="@string/back_yes"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:fontFamily="@font/open_sans_bold"
+        android:text="@string/set_up_profile"
+        android:textColor="@color/black"
+        android:textSize="26sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imageViews" />
+
+
+    <LinearLayout
+    android:id="@+id/progressLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="90dp"
+    android:layout_marginEnd="90dp"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:layout_marginTop="10dp"
+    app:layout_constraintTop_toBottomOf="@id/textView9" >
+
+
+    <!-- Circle 1 -->
+    <FrameLayout
+        android:id="@+id/circle1"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/circle_grey"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/label1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/_1"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- Rect 1 -->
+    <View
+        android:id="@+id/rect1"
+        android:layout_width="0dp"
+        android:layout_height="5dp"
+        android:layout_weight="1"
+        android:background="@drawable/rect2"/>
+
+    <!-- Circle 2 -->
+    <FrameLayout
+        android:id="@+id/circle2"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/circle_grey"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/label2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/_2"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+    </FrameLayout>
+
+    <!-- Rect 2 -->
+    <View
+        android:id="@+id/rect2"
+        android:layout_width="0dp"
+        android:layout_height="5dp"
+        android:layout_weight="1"
+        android:background="@drawable/rect2"/>
+
+    <!-- Circle 3 -->
+    <FrameLayout
+        android:id="@+id/circle3"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/circle_grey"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/label3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/_3"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+    </FrameLayout>
+
+
+</LinearLayout>
+
+
+
+    <!-- Personal info title -->
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/poppins_regular"
+        android:text="@string/personal_information"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/progressLayout" />
+
+    <!-- 👇 keep the rest of your TextViews, EditTexts, and Button as they are -->
+
+    <!-- Full Name -->
+    <TextView
+        android:id="@+id/textView12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/poppins_regular"
+        android:text="@string/firstname_label"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView" />
+
+    <EditText
+        android:id="@+id/EditText0"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="50dp"
+        android:background="@drawable/edit_text"
+        android:textColor="@color/black"
+        android:hint="@string/enter_your_first_name"
+        android:drawableEnd="@drawable/profiles"
+        android:drawablePadding="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView12"/>
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/textView13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="40dp"
+        android:fontFamily="@font/poppins_regular"
+        android:text="@string/lastname_label"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/EditText0" />
+
+    <EditText
+        android:id="@+id/EditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="50dp"
+        android:background="@drawable/edit_text"
+        android:textColor="@color/black"
+        android:hint="@string/enter_your_last_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView13" />
+
+    <!-- Contact Number -->
+    <TextView
+        android:id="@+id/textViews0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="40dp"
+        android:fontFamily="@font/poppins_regular"
+        android:text="@string/contacr_label"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/EditText" />
+
+    <LinearLayout
+        android:id="@+id/phoneInputContainer"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/edit_text"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/textViews0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="50dp">
+
+        <TextView
+            android:id="@+id/countryCode"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:text="@string/_63"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:drawablePadding="8dp"
+            app:drawableStartCompat="@drawable/flagf" />
+
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@android:color/darker_gray" />
+
+        <EditText
+            android:id="@+id/editTextPhone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            android:hint="@string/phone_number1"
+            android:inputType="phone"
+            android:paddingStart="12dp"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            tools:ignore="RtlSymmetry" />
+    </LinearLayout>
+
+    <!-- Birth Date -->
+    <TextView
+        android:id="@+id/textViews1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="40dp"
+        android:fontFamily="@font/poppins_regular"
+        android:text="@string/birthdate_label"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/phoneInputContainer" />
+
+        <EditText
+            android:id="@+id/EditTexts1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="50dp"
+            android:background="@drawable/edit_text"
+            android:textColor="@color/black"
+            android:hint="@string/mmddyy"
+            android:text=""
+            android:inputType="none"
+            android:drawableEnd="@drawable/calendar"
+            android:drawablePadding="10dp"
+            android:focusable="false"
+            android:clickable="true"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textViews1" />
+
+        <!-- Address -->
+        <TextView
+            android:id="@+id/textViews02"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:layout_marginStart="40dp"
+            android:fontFamily="@font/poppins_regular"
+            android:text="@string/participants_must_be_18_years_or_older_to_be_eligible"
+            android:textColor="@color/red"
+            android:textSize="13sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/EditTexts1" />
+    <!-- Address -->
+    <TextView
+        android:id="@+id/textViews2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="40dp"
+        android:fontFamily="@font/poppins_regular"
+        android:text="@string/address_label"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textViews02" />
+
+    <EditText
+        android:id="@+id/EditTexts2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="50dp"
+        android:background="@drawable/edit_text"
+        android:hint="@string/enter_your_address"
+        android:drawableEnd="@drawable/globe"
+        android:drawablePadding="10dp"
+        android:textColor="@color/black"
+        android:inputType="textPostalAddress"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:gravity="center_vertical|start"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textViews2" />
+
+        <!-- Gender & Marital Status -->
+        <!-- Gender & Marital Status -->
+        <LinearLayout
+            android:id="@+id/genderMaritalContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="50dp"
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/EditTexts2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Gender -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    android:id="@+id/textViews12"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text="@string/gender_label"
+                    android:textColor="@color/black"
+                    android:textSize="15sp" />
+
+                <AutoCompleteTextView
+                    android:id="@+id/spinnerGender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:textColor="@color/black"
+                    android:hint="@string/gender_label"
+                    android:background="@drawable/edit_text"
+                    android:drawableEnd="@drawable/drop_down"
+                    android:inputType="none"
+                    android:focusable="false"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:entries="@array/gender_options"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <!-- Marital Status -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    android:id="@+id/textViews13"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text="@string/marital_label"
+                    android:textColor="@color/black"
+                    android:textSize="15sp" />
+                <AutoCompleteTextView
+                    android:id="@+id/spinnerMaritalStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:textColor="@color/black"
+                    android:hint="@string/marital_label"
+                    android:background="@drawable/edit_text"
+                    android:drawableEnd="@drawable/drop_down"
+                    android:inputType="none"
+                    android:focusable="false"
+                    android:paddingStart="5dp"
+                    android:paddingEnd="0dp"
+                    android:entries="@array/Marital_status"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textSize="15sp" />
+
+
+            </LinearLayout>
+        </LinearLayout>
+    <!-- Next Button -->
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:backgroundTint="#D4AF37"
+        android:text="@string/next3"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:layout_marginTop="30dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/genderMaritalContainer" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

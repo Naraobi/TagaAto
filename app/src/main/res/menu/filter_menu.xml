@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/all" android:title="All" />
+    <item android:id="@+id/north_district" android:title="North District" />
+    <item android:id="@+id/south_district" android:title="South District" />
+</menu>
